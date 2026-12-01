@@ -5,13 +5,13 @@ the SuperSDK release pipeline together with [supersdk-ios](https://github.com/su
 every version is a tag, and version `X` of this package depends on SuperSDK `X` exactly. Do not edit
 this repository by hand (source: `packages/ios-sdk-push-firebase` in the SuperSDK monorepo).
 
-Latest published here: `3.0.23`
+Latest published here: `3.0.25-SNAPSHOT`
 
 ## Add the package
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/supersdks/supersdk-ios-push-firebase.git", exact: "3.0.23")
+    .package(url: "https://github.com/supersdks/supersdk-ios-push-firebase.git", exact: "3.0.25-SNAPSHOT")
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
@@ -20,7 +20,7 @@ targets: [
 ]
 ```
 
-This brings in SuperSDK (same version) and FirebaseMessaging (firebase-ios-sdk 11–13). Requires iOS 15+.
+This brings in SuperSDK (same version) and FirebaseMessaging (firebase-ios-sdk 11–13). Requires iOS 16+.
 Test builds are `x.y.z-SNAPSHOT`; pin them with `exact:`.
 
 ## Wire it up
