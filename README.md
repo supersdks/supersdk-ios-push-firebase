@@ -5,13 +5,13 @@ the SuperSDK release pipeline together with [supersdk-ios](https://github.com/su
 every version is a tag, and version `X` of this package depends on SuperSDK `X` exactly. Do not edit
 this repository by hand (source: `packages/ios-sdk-push-firebase` in the SuperSDK monorepo).
 
-Latest published here: `3.0.46-SNAPSHOT`
+Latest published here: `3.0.47`
 
 ## Add the package
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/supersdks/supersdk-ios-push-firebase.git", exact: "3.0.46-SNAPSHOT")
+    .package(url: "https://github.com/supersdks/supersdk-ios-push-firebase.git", exact: "3.0.47")
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
